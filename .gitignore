@@ -1,0 +1,58 @@
+# Data and outputs (do not commit)
+raw_data/
+data/
+*.h5
+*.tif
+*.tiff
+*.mat
+*.mltbx
+cell/
+cut/
+H5/
+Fourier_*/
+Psi_*/
+PsiSmoothed_*/
+roi_evolution*/
+roi_fourier*/
+airburst_outputs/
+test_output/
+videos/
+pic/
+Transport/
+ROI_evolution/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE and OS
+.idea/
+.vscode/
+*.ipynb_checkpoints
+.DS_Store
+Thumbs.db
+
+# Docs/binary (optional: remove if you want to track these)
+*.pptx
+*.docx
+*.pdf
+*.ilp
+*.zip
+
+# Large media
+*.mov
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.webloc
